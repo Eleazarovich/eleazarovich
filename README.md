@@ -1,8 +1,16 @@
-# Hi, I’m Eleazar Nhamuave
+# My name is Eleazar
 
-I build full-stack apps that make everyday workflows easier. I’m especially interested in tools that help people manage their work and make sense of financial decisions.
+I’m an AI engineer.
 
-## Things I’ve built
+Chess taught me to think strategically. Engineering gave me a way to build.
+
+Software is my creative medium. It's how I explore ideas and bring them to life.
+
+AI has expanded what I can build, but it hasn't changed why I build.
+
+Curious by nature. Builder by choice.
+
+## Projects
 
 - [Taskmate](https://github.com/Eleazarovich/taskmate) – A chess-inspired Kanban board that takes tasks from Pawn to King.
 - [Enviro365 Investments](https://github.com/Eleazarovich/enviro365-investments) – An investor portal for portfolios, withdrawals, and statements.

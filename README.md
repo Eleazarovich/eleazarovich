@@ -1,6 +1,6 @@
 # My name is Eleazar
 
-I’m an AI engineer.
+## AI Engineer
 
 Chess taught me to think strategically. Engineering gave me a way to build.
 
